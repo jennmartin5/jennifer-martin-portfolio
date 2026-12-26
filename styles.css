@@ -3065,3 +3065,29 @@ over the bowl in kitty-idle.png
     height: 44px;
   }
 }
+
+
+/* Match Featured Interview to Publication Card */
+
+.about-copy .publication-card .publication-label {
+  margin: 0 0 14px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.about-copy .publication-card h3 {
+  margin: 0 0 14px;
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+
+.about-copy .publication-card .publication-meta {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
